@@ -1,1 +1,1 @@
-[[https://pasteboard.co/H8qodQT.png|alt=CryptIDArch]]
+![](https://ibb.co/f32hLn)
