@@ -1,1 +1,1 @@
-![Architecture Diagram](https://ibb.co/f32hLn)
+![]([[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]])
