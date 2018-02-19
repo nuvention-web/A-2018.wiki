@@ -1,1 +1,1 @@
-![Architecture Diagram](https://pasteboard.co/H8qodQT.png)
+![Architecture Diagram](https://ibb.co/f32hLn)
