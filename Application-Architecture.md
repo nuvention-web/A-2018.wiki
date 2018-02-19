@@ -1,1 +1,1 @@
-![](https://ibb.co/f32hLn)
+![](http://www.clker.com/cliparts/c/2/4/3/1194986855125869974rubik_s_cube_random_petr_01.svg.med.png)
