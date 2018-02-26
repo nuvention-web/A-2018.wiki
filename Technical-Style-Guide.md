@@ -30,3 +30,17 @@ Unit Testing: [`Jest`](https://facebook.github.io/jest/) & [`Enzyme`](https://gi
 Blockchain: [`Eth-Tester`](https://github.com/ethereum/eth-tester)
 
 e2e: [`TestCafe`](https://devexpress.github.io/testcafe/) 
+
+## Development Practices
+
+### Gitflow Principles:
+* Maintain two branches: master and develop
+* Create new branches for all slices from develop branch
+* Developers will create their branches off the develop branch and commit to it. 
+* Maintain a develop branch where story branch patches are integrated
+* Tag only stable versions in the master branch
+* The master branch is most stable branch
+
+
+Follow [this](https://github.com/chrisjlee/git-style-guide) link for more information.
+
