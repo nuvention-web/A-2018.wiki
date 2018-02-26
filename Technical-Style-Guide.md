@@ -1,9 +1,16 @@
 ## React + Redux
-Following this guide style: https://github.com/ghengeveld/react-redux-styleguide
+Following this guide: https://github.com/ghengeveld/react-redux-styleguide
 
-***
 
 ## JavaScript
-https://google.github.io/styleguide/javascriptguide.xml
+Following this guide: https://google.github.io/styleguide/javascriptguide.xml
 
+
+## Commenting Conventions
+
+
+## Conventions for filenames and contents
+
+
+## Naming Conventions
 
