@@ -25,7 +25,7 @@ We will be following this naming convention: https://github.com/airbnb/javascrip
 
 ## Testing
 
-Unit Testing: ['Jest'](https://facebook.github.io/jest/) & [`Enzyme`](https://github.com/airbnb/enzyme)
+Unit Testing: [`Jest`](https://facebook.github.io/jest/) & [`Enzyme`](https://github.com/airbnb/enzyme)
 
 Blockchain: [`Eth-Tester`](https://github.com/ethereum/eth-tester)
 
