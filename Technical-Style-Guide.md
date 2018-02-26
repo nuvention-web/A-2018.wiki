@@ -38,7 +38,7 @@ e2e: [`TestCafe`](https://devexpress.github.io/testcafe/)
 * Create new branches for all stories from `develop` branch
 * Developers will create their branches off the `develop` branch and commit to it. 
 * Maintain a develop branch where stories branch patches are integrated
-* Tag only stable versions in the `master` branch
+* Tag only stable versions in the `master` branch at the end of each sprint
 * The `master` branch is most stable branch
 
 
