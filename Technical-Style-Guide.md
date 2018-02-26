@@ -34,12 +34,12 @@ e2e: [`TestCafe`](https://devexpress.github.io/testcafe/)
 ## Development Practices
 
 ### Gitflow Principles:
-* Maintain two branches: master and develop
-* Create new branches for all slices from develop branch
-* Developers will create their branches off the develop branch and commit to it. 
-* Maintain a develop branch where story branch patches are integrated
-* Tag only stable versions in the master branch
-* The master branch is most stable branch
+* Maintain two branches: `master` and `develop`
+* Create new branches for all stories from `develop` branch
+* Developers will create their branches off the `develop` branch and commit to it. 
+* Maintain a develop branch where stories branch patches are integrated
+* Tag only stable versions in the `master` branch
+* The `master` branch is most stable branch
 
 
 Follow [this](https://github.com/chrisjlee/git-style-guide) link for more information.
