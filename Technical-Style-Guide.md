@@ -23,4 +23,10 @@ We might want to use the same style for all files (not only for React components
 ## Conventions for filenames and contents
 We will be following this naming convention: https://github.com/airbnb/javascript/tree/master/react#naming
 
+## Testing
 
+Unit Testing: ['Jest'](https://facebook.github.io/jest/) & [`Enzyme`](https://github.com/airbnb/enzyme)
+
+Blockchain: [`Eth-Tester`](https://github.com/ethereum/eth-tester)
+
+e2e: [`TestCafe`](https://devexpress.github.io/testcafe/) 
