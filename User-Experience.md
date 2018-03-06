@@ -1,1 +1,1 @@
-![UX Diagram](https://ibb.co/mkWwL7)
+![UX Diagram](http://i68.tinypic.com/21jnoxt.jpg)
