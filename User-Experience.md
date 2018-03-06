@@ -1,1 +1,1 @@
-![](https://imgur.com/r1s6ZiF)
+![UX Diagram](https://imgur.com/r1s6ZiF)
